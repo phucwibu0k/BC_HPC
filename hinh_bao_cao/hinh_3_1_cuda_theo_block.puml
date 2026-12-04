@@ -1,0 +1,28 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 180
+start
+:CPU khởi chạy kernel assign_and_sum;
+fork
+  partition "Block 0" {
+    :Xóa 4K phần tử trong\nbộ nhớ chia sẻ;
+    :__syncthreads();
+    :Luồng có i < N tìm cụm\nvà atomicAdd vào tổng của block;
+    :__syncthreads();
+    :atomicAdd các tổng khác 0\nvào mảng toàn cục 64 bit;
+  }
+fork again
+  partition "Block khác" {
+    :Mỗi block xóa\nvùng tổng riêng;
+    :__syncthreads();
+    :Luồng có i < N tìm cụm\nvà atomicAdd vào tổng của block;
+    :__syncthreads();
+    :atomicAdd các tổng khác 0\nvào mảng toàn cục 64 bit;
+  }
+end fork
+:Kết thúc kernel sau khi
+mọi block đã gộp xong;
+:Sau khi kernel kết thúc,\nupdate_centers dùng tổng toàn cục;
+stop
+@enduml

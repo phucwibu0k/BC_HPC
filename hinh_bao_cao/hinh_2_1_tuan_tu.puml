@@ -1,0 +1,18 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 180
+start
+:Đọc ảnh, giải mã sang RGB;
+:Khởi tạo K tâm từ ảnh;
+repeat
+  :Xóa tổng R, G, B và số điểm của từng cụm;
+  :Duyệt mọi điểm ảnh;
+  :Tìm tâm gần nhất và cộng vào thống kê cụm;
+  :Tính tâm mới, giữ tâm cũ nếu cụm rỗng;
+repeat while (Còn vòng lặp và tâm dịch chuyển > 0,1?) is (Có) not (Không)
+:Gán lại nhãn theo các tâm cuối;
+:Dựng ảnh kết quả;
+:Hiển thị hoặc lưu theo tham số dòng lệnh;
+stop
+@enduml

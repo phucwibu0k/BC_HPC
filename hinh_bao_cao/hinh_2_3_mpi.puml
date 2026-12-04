@@ -1,0 +1,25 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 180
+participant "Rank 0" as R0
+participant "Các rank 1…p−1" as R
+R0 -> R0 : Đọc ảnh RGB, khởi tạo K tâm
+R0 -> R : MPI_Bcast: N, K và tâm ban đầu
+group Tất cả rank
+  R0 <-> R : MPI_Barrier; bắt đầu đo
+  R0 -> R : MPI_Scatterv: chia các đoạn ảnh
+  note over R0 : Rank 0 cũng nhận một đoạn.
+  loop Đến khi hội tụ hoặc đủ số vòng
+    R0 -> R0 : Gán cụm, cộng tổng cục bộ
+    R -> R : Gán cụm, cộng tổng cục bộ
+    R0 <-> R : MPI_Allreduce: tổng 4K giá trị về mọi rank
+    note over R0,R : Mọi rank cập nhật tâm và kiểm tra dừng
+  end
+  note over R0,R : Mỗi rank gán lại nhãn theo tâm cuối
+  R -> R0 : MPI_Gatherv: thu nhãn theo thứ tự ảnh
+  R -> R0 : MPI_Reduce (MAX): lấy thời gian lớn nhất
+  note over R0,R : MPI_Finalize
+end
+R0 -> R0 : Dựng ảnh kết quả
+@enduml

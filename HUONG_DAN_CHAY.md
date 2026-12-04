@@ -1,13 +1,14 @@
 # Chạy K-means phân đoạn ảnh RGB trên Windows và Linux
 
-Mỗi thư mục `windows/` và `linux/` chứa bốn chương trình:
+Mỗi thư mục `windows/` và `linux/` chứa bốn phiên bản cơ sở và một biến thể CUDA tối ưu:
 
 | File nguồn | Chương trình | Cách xử lý |
 |---|---|---|
 | `kmeans_sequential.cpp` | `kmeans_sequential` | C/C++ tuần tự |
 | `kmeans_openmp.cpp` | `kmeans_openmp` | OpenMP, mặc định yêu cầu 4 luồng |
 | `kmeans_mpi.cpp` | `kmeans_mpi` | MPI, số tiến trình do `mpiexec -n` xác định |
-| `kmeans_cuda.cu` | `kmeans_cuda` | CUDA C++, chạy thuật toán trên GPU NVIDIA |
+| `kmeans_cuda.cu` | `kmeans_cuda` | CUDA cơ sở, cộng thống kê vào bộ nhớ toàn cục |
+| `kmeans_cuda_block.cu` | `kmeans_cuda_block` | CUDA tối ưu, gộp thống kê theo block trước khi cộng vào bộ nhớ toàn cục |
 
 Trên Windows, các chương trình có đuôi `.exe`. File `kmeans_common.hpp` chứa phần đọc ảnh, tham số, khởi tạo, cập nhật tâm CPU và cửa sổ hiển thị dùng chung; cần giữ cạnh các file nguồn khi biên dịch. Thuật toán được tự cài đặt, không gọi `cv::kmeans`.
 
@@ -22,6 +23,7 @@ Truyền đường dẫn ảnh làm tham số đầu tiên, sau đó là cấu h
 ./linux/build/kmeans_openmp "/duong dan/anh.jpg" --k 8 --threads 4
 mpiexec -n 4 ./linux/build/kmeans_mpi "/duong dan/anh.jpg" --k 8
 ./linux/build/kmeans_cuda "/duong dan/anh.jpg" --k 8 --block-size 256
+./linux/build/kmeans_cuda_block "/duong dan/anh.jpg" --k 8 --block-size 256
 ```
 
 ### Windows (PowerShell)
@@ -80,7 +82,7 @@ Biên dịch từ thư mục dự án:
 ./linux/build.sh
 ```
 
-Các file thực thi nằm trong `linux/build/`. Nếu thiếu MPI hoặc CUDA Toolkit, CMake cảnh báo và chỉ tạo những bản có đủ công cụ; cần cài đủ rồi cấu hình lại để có cả bốn bản. Nếu CMake đã ghi nhớ CUDA không có, cấu hình lại với `cmake --fresh` hoặc chỉ định trực tiếp trình biên dịch:
+Các file thực thi nằm trong `linux/build/`. Nếu thiếu MPI hoặc CUDA Toolkit, CMake cảnh báo và chỉ tạo những bản có đủ công cụ; cần cài đủ rồi cấu hình lại để có mọi chương trình. Nếu CMake đã ghi nhớ CUDA không có, cấu hình lại với `cmake --fresh` hoặc chỉ định trực tiếp trình biên dịch:
 
 ```bash
 ./linux/build.sh -DCMAKE_CUDA_COMPILER=/opt/cuda/bin/nvcc
@@ -92,15 +94,18 @@ Có thể đặt `-DCMAKE_CUDA_ARCHITECTURES=75` cho GTX 1650; với GPU khác, 
 
 Để kiểm tra đủ bốn phiên bản mà không dùng quyền quản trị, MPI/CUDA đã được cài vào `~/.local/share/bc-hpc-tools`, host compiler GCC 14 vào `~/.local/share/bc-hpc-compiler`. OpenCV dùng bản có sẵn của hệ thống. Các thư mục này ở ngoài dự án và không được mang theo khi sao chép mã nguồn sang máy khác.
 
-Trong terminal mới, nạp đường dẫn công cụ trước khi dùng `mpiexec` hoặc cấu hình lại bản build:
+Trong terminal mới, chạy dòng `source` tương ứng với shell đang dùng để nạp đường dẫn công cụ, sau đó biên dịch hoặc chạy MPI:
 
 ```bash
-source linux/env.sh
+source linux/env.sh  # Bash/Zsh
+# Nếu đang dùng Fish, thay dòng trên bằng: source linux/env.fish
 ./linux/build.sh
 mpiexec -n 4 ./linux/build/kmeans_mpi "anh.jpg" --k 8
 ```
 
-`env.sh` chỉ dùng các công cụ riêng nếu chúng tồn tại. Trên máy khác, cài thư viện/toolkit như hướng dẫn phía trên. Các file nhị phân trong `linux/build/` đã được biên dịch cho môi trường hiện tại; khi chuyển máy nên biên dịch lại.
+Hai file nạp môi trường chỉ dùng các công cụ riêng nếu chúng tồn tại. Trên máy khác, cài thư viện/toolkit như hướng dẫn phía trên. Các file nhị phân trong `linux/build/` đã được biên dịch cho môi trường hiện tại; khi chuyển máy nên biên dịch lại.
+
+Nếu chương trình báo thiếu một thư viện như `libopencv_highgui.so.500` sau khi hệ thống nâng cấp OpenCV, nạp môi trường theo shell rồi chạy `./linux/build.sh --fresh` để biên dịch lại với thư viện hiện có. Trên máy GTX 1650/GTX 1650 SUPER, có thể thêm `-DCMAKE_CUDA_ARCHITECTURES=75`.
 
 ## Biên dịch trên Windows
 
@@ -145,7 +150,7 @@ python tests/test_versions.py windows/build/Release
 
 Kiểm tra bao gồm ảnh hai màu có kết quả biết trước, một màu/cụm rỗng, một điểm ảnh, trung bình khi K = 1, ảnh ngẫu nhiên, giới hạn một vòng lặp, đường dẫn tiếng Việt có khoảng trắng, đầu vào sai và bảo toàn ảnh gốc. OpenMP được so với 1/2/4 luồng; CUDA được so với block size 32/128/256/1024; nếu có `mpiexec` trong PATH thì kiểm tra thêm MPI với 1/2/4 tiến trình, kể cả tiến trình không nhận điểm ảnh. Bản chưa được biên dịch được ghi rõ là bỏ qua; nếu bản CUDA đã có nhưng không chạy được thì kiểm tra thất bại.
 
-Cả bốn bản dùng cùng khởi tạo farthest-first với điểm đầu chọn bằng seed 42, cùng quy tắc phá hòa bằng cụm có chỉ số nhỏ nhất, giữ nguyên tâm cụm rỗng và cùng tiêu chí dừng. Tổng RGB và số phần tử dùng số nguyên 64 bit để tránh sai khác thứ tự cộng song song. Nhãn được tính lại theo tâm cuối cùng trước khi dựng ảnh.
+Tất cả chương trình dùng cùng khởi tạo farthest-first với điểm đầu chọn bằng seed 42, cùng quy tắc phá hòa bằng cụm có chỉ số nhỏ nhất, giữ nguyên tâm cụm rỗng và cùng tiêu chí dừng. Tổng RGB và số phần tử toàn cục dùng số nguyên 64 bit. Bản CUDA theo block dùng số nguyên 32 bit cho thống kê cục bộ. Nhãn được tính lại theo tâm cuối cùng trước khi dựng ảnh.
 
 Dòng kết quả trên terminal có `pixels`, `k`, `iterations`, `compute_ms`, `sse`; CUDA có thêm `kernel_ms`:
 
@@ -156,7 +161,7 @@ Dòng kết quả trên terminal có `pixels`, `k`, `iterations`, `compute_ms`, 
 
 Chỉ so sánh speedup khi hiểu đúng các phạm vi trên. Đây là chương trình chạy từng ảnh để xem kết quả; muốn đưa số liệu vào báo cáo cần chạy tối thiểu ba lượt/cấu hình và lưu điều kiện đo. Phép đo không bao gồm toàn bộ thời gian từ lúc gọi chương trình đến khi mở cửa sổ.
 
-OpenMP dùng tổng riêng từng luồng rồi gộp để tránh tranh chấp. CUDA giữ ảnh và tâm trên GPU trong quá trình lặp, nhưng sử dụng atomic toàn cục để tổng hợp cụm: đây là bản cơ sở đúng chức năng; ảnh lớn hoặc ít cụm có thể chịu tranh chấp và chưa đảm bảo nhanh hơn CPU. Cần đo trước khi quyết định tối ưu reduction theo block.
+OpenMP dùng tổng riêng từng luồng rồi gộp. CUDA cơ sở cộng trực tiếp vào bộ tổng toàn cục. CUDA tối ưu cộng vào bộ nhớ chia sẻ của từng block trước, rồi chỉ gộp các thống kê khác 0 vào bộ tổng toàn cục. Hai bản CUDA giữ nguyên cách tính khoảng cách và cập nhật tâm để so sánh đúng tác động của cách tổng hợp.
 
 ## Tài liệu API đã đối chiếu
 

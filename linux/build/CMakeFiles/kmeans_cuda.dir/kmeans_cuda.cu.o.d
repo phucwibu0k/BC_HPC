@@ -331,6 +331,15 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o : /home/phuc/BC_HPC/linux/kmeans_cud
     /usr/include/opencv5/opencv2/core/bufferpool.hpp \
     /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/array \
     /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/compare \
+    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/functional \
+    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/std_function.h \
+    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/unordered_map \
+    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/unordered_map.h \
+    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/hashtable.h \
+    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/hashtable_policy.h \
+    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/enable_special_members.h \
+    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/node_handle.h \
+    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/erase_if.h \
     /usr/include/opencv5/opencv2/core/mat.inl.hpp \
     /usr/include/opencv5/opencv2/core/persistence.hpp \
     /usr/include/opencv5/opencv2/core/operations.hpp \
@@ -362,15 +371,6 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o : /home/phuc/BC_HPC/linux/kmeans_cud
     /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/istream.tcc \
     /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/sstream.tcc \
     /usr/include/opencv5/opencv2/core/utility.hpp \
-    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/functional \
-    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/std_function.h \
-    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/unordered_map \
-    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/unordered_map.h \
-    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/hashtable.h \
-    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/hashtable_policy.h \
-    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/enable_special_members.h \
-    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/node_handle.h \
-    /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/erase_if.h \
     /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/mutex \
     /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/bits/chrono.h \
     /home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/ratio \

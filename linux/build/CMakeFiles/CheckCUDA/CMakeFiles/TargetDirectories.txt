@@ -1,0 +1,2 @@
+/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/edit_cache.dir
+/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/rebuild_cache.dir

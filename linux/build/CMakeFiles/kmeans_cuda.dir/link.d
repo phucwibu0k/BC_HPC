@@ -3,13 +3,13 @@ kmeans_cuda: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o \
   CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o \
-  /usr/lib/libopencv_highgui.so.5.0.0 \
-  /usr/lib/libopencv_videoio.so.5.0.0 \
-  /usr/lib/libopencv_imgcodecs.so.5.0.0 \
-  /usr/lib/libopencv_imgproc.so.5.0.0 \
-  /usr/lib/libopencv_geometry.so.5.0.0 \
-  /usr/lib/libopencv_flann.so.5.0.0 \
-  /usr/lib/libopencv_core.so.5.0.0 \
+  /usr/lib/libopencv_highgui.so.5.1.0 \
+  /usr/lib/libopencv_videoio.so.5.1.0 \
+  /usr/lib/libopencv_imgcodecs.so.5.1.0 \
+  /usr/lib/libopencv_imgproc.so.5.1.0 \
+  /usr/lib/libopencv_geometry.so.5.1.0 \
+  /usr/lib/libopencv_flann.so.5.1.0 \
+  /usr/lib/libopencv_core.so.5.1.0 \
   /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/libcudadevrt.a \
   /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/libcudart_static.a \
   /home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib64/librt.a \
@@ -72,10 +72,12 @@ kmeans_cuda: \
   /usr/lib/libpng16.so.16 \
   /usr/lib/libz.so.1 \
   /usr/lib/libtiff.so.6 \
-  /usr/lib/libjxl.so.0.12 \
-  /usr/lib/libjxl_threads.so.0.12 \
+  /usr/lib/libjxl.so.0.13 \
+  /usr/lib/libjxl_threads.so.0.13 \
   /usr/lib/libopenjp2.so.7 \
   /usr/lib/libOpenEXR-3_5.so.34 \
+  /usr/lib/libharfbuzz-raster.so.0 \
+  /usr/lib/libharfbuzz.so.0 \
   /usr/lib/liblapack.so.3 \
   /usr/lib/libcblas.so.3 \
   /usr/lib/libtbb.so.12 \
@@ -91,7 +93,6 @@ kmeans_cuda: \
   /usr/lib/libQt6DBus.so.6 \
   /usr/lib/libxkbcommon.so.0 \
   /usr/lib/libOpenGL.so.0 \
-  /usr/lib/libharfbuzz.so.0 \
   /usr/lib/libmd4c.so.0 \
   /usr/lib/libfreetype.so.6 \
   /usr/lib/libfontconfig.so.1 \
@@ -102,7 +103,7 @@ kmeans_cuda: \
   /usr/lib/libdouble-conversion.so.3 \
   /usr/lib/libb2.so.1 \
   /usr/lib/libpcre2-16.so.0 \
-  /usr/lib/libcrypto.so.3 \
+  /usr/lib/libcrypto.so.4 \
   /usr/lib/libzstd.so.1 \
   /usr/lib32/libgmodule-2.0.so.0 \
   /usr/lib/libgmodule-2.0.so.0 \
@@ -129,6 +130,9 @@ kmeans_cuda: \
   /usr/lib/libgmp.so.10 \
   /usr/lib32/libgnutls.so.30 \
   /usr/lib/libgnutls.so.30 \
+  /usr/lib32/libcurl.so.4 \
+  /usr/lib/libcurl.so.4 \
+  /usr/lib/librist.so.4 \
   /usr/lib/libsrt.so.1.5 \
   /usr/lib/libssh.so.4 \
   /usr/lib/libzmq.so.5 \
@@ -186,7 +190,7 @@ kmeans_cuda: \
   /usr/lib32/libasound.so.2 \
   /usr/lib/libasound.so.2 \
   /usr/lib/libpulse.so.0 \
-  /usr/lib/libsndio.so.7 \
+  /usr/lib/libsndio.so.9 \
   /usr/lib/libv4l2.so.0 \
   /usr/lib/libXv.so.1 \
   /usr/lib32/libXext.so.6 \
@@ -194,7 +198,7 @@ kmeans_cuda: \
   /usr/lib/libsharpyuv.so.0 \
   /usr/lib/libdeflate.so.0 \
   /usr/lib/libjbig.so.2.2 \
-  /usr/lib/libjxl_cms.so.0.12 \
+  /usr/lib/libjxl_cms.so.0.13 \
   /usr/lib/libhwy.so.1 \
   /usr/lib32/libbrotlidec.so.1 \
   /usr/lib/libbrotlidec.so.1 \
@@ -203,11 +207,11 @@ kmeans_cuda: \
   /usr/lib/libIlmThread-3_5.so.34 \
   /usr/lib/libOpenEXRCore-3_5.so.34 \
   /usr/lib/libIex-3_5.so.34 \
+  /usr/lib/libgraphite2.so.3 \
   /usr/lib/libblas.so.3 \
   /usr/lib32/libgfortran.so.5 \
   /usr/lib/libgfortran.so.5 \
   /usr/lib/libdbus-1.so.3 \
-  /usr/lib/libgraphite2.so.3 \
   /usr/lib32/libexpat.so.1 \
   /usr/lib/libexpat.so.1 \
   /usr/lib32/libicudata.so.78 \
@@ -231,6 +235,25 @@ kmeans_cuda: \
   /usr/lib/libhogweed.so.7 \
   /usr/lib32/libnettle.so.9 \
   /usr/lib/libnettle.so.9 \
+  /usr/lib32/libnghttp3.so.9 \
+  /usr/lib/libnghttp3.so.9 \
+  /usr/lib32/libngtcp2_crypto_ossl.so.0 \
+  /usr/lib/libngtcp2_crypto_ossl.so.0 \
+  /usr/lib32/libngtcp2.so.16 \
+  /usr/lib/libngtcp2.so.16 \
+  /usr/lib32/libnghttp2.so.14 \
+  /usr/lib/libnghttp2.so.14 \
+  /usr/lib32/libssh2.so.1 \
+  /usr/lib/libssh2.so.1 \
+  /usr/lib32/libpsl.so.5 \
+  /usr/lib/libpsl.so.5 \
+  /usr/lib32/libssl.so.4 \
+  /usr/lib/libssl.so.4 \
+  /usr/lib32/libgssapi_krb5.so.2 \
+  /usr/lib/libgssapi_krb5.so.2 \
+  /usr/lib/libmbedcrypto.so.16 \
+  /usr/lib/libcjson.so.1 \
+  /usr/lib/liblz4.so.1 \
   /usr/lib/libsodium.so.26 \
   /usr/lib/libpgm-5.3.so.0 \
   /usr/lib/libsoxr.so.0 \
@@ -254,7 +277,7 @@ kmeans_cuda: \
   /usr/lib/libbs2b.so.0 \
   /usr/lib/librubberband.so.3 \
   /usr/lib/libfribidi.so.0 \
-  /usr/lib/libplacebo.so.360 \
+  /usr/lib/libplacebo.so.387 \
   /usr/lib/libvmaf.so.3 \
   /usr/lib/libass.so.9 \
   /usr/lib/libvidstab.so.1.2 \
@@ -270,6 +293,18 @@ kmeans_cuda: \
   /usr/lib32/libbrotlicommon.so.1 \
   /usr/lib/libbrotlicommon.so.1 \
   /usr/lib/libopenjph.so.0.33 \
+  /usr/lib32/libkrb5.so.3 \
+  /usr/lib/libkrb5.so.3 \
+  /usr/lib32/libk5crypto.so.3 \
+  /usr/lib/libk5crypto.so.3 \
+  /usr/lib32/libcom_err.so.2 \
+  /usr/lib/libcom_err.so.2 \
+  /usr/lib32/libkrb5support.so.0 \
+  /usr/lib/libkrb5support.so.0 \
+  /usr/lib32/libkeyutils.so.1 \
+  /usr/lib/libkeyutils.so.1 \
+  /usr/lib32/libresolv.so.2 \
+  /usr/lib/libresolv.so.2 \
   /usr/lib32/libmount.so.1 \
   /usr/lib/libmount.so.1 \
   /usr/lib/libglycin-2.so.0 \
@@ -305,19 +340,19 @@ kmeans_cuda: \
 
 CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 
-/usr/lib/libopencv_highgui.so.5.0.0:
+/usr/lib/libopencv_highgui.so.5.1.0:
 
-/usr/lib/libopencv_videoio.so.5.0.0:
+/usr/lib/libopencv_videoio.so.5.1.0:
 
-/usr/lib/libopencv_imgcodecs.so.5.0.0:
+/usr/lib/libopencv_imgcodecs.so.5.1.0:
 
-/usr/lib/libopencv_imgproc.so.5.0.0:
+/usr/lib/libopencv_imgproc.so.5.1.0:
 
-/usr/lib/libopencv_geometry.so.5.0.0:
+/usr/lib/libopencv_geometry.so.5.1.0:
 
-/usr/lib/libopencv_flann.so.5.0.0:
+/usr/lib/libopencv_flann.so.5.1.0:
 
-/usr/lib/libopencv_core.so.5.0.0:
+/usr/lib/libopencv_core.so.5.1.0:
 
 /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/libcudadevrt.a:
 
@@ -443,13 +478,17 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 
 /usr/lib/libtiff.so.6:
 
-/usr/lib/libjxl.so.0.12:
+/usr/lib/libjxl.so.0.13:
 
-/usr/lib/libjxl_threads.so.0.12:
+/usr/lib/libjxl_threads.so.0.13:
 
 /usr/lib/libopenjp2.so.7:
 
 /usr/lib/libOpenEXR-3_5.so.34:
+
+/usr/lib/libharfbuzz-raster.so.0:
+
+/usr/lib/libharfbuzz.so.0:
 
 /usr/lib/liblapack.so.3:
 
@@ -481,8 +520,6 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 
 /usr/lib/libOpenGL.so.0:
 
-/usr/lib/libharfbuzz.so.0:
-
 /usr/lib/libmd4c.so.0:
 
 /usr/lib/libfreetype.so.6:
@@ -503,7 +540,7 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 
 /usr/lib/libpcre2-16.so.0:
 
-/usr/lib/libcrypto.so.3:
+/usr/lib/libcrypto.so.4:
 
 /usr/lib/libzstd.so.1:
 
@@ -556,6 +593,12 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 /usr/lib32/libgnutls.so.30:
 
 /usr/lib/libgnutls.so.30:
+
+/usr/lib32/libcurl.so.4:
+
+/usr/lib/libcurl.so.4:
+
+/usr/lib/librist.so.4:
 
 /usr/lib/libsrt.so.1.5:
 
@@ -671,7 +714,7 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 
 /usr/lib/libpulse.so.0:
 
-/usr/lib/libsndio.so.7:
+/usr/lib/libsndio.so.9:
 
 /usr/lib/libv4l2.so.0:
 
@@ -687,7 +730,7 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 
 /usr/lib/libjbig.so.2.2:
 
-/usr/lib/libjxl_cms.so.0.12:
+/usr/lib/libjxl_cms.so.0.13:
 
 /usr/lib/libhwy.so.1:
 
@@ -705,6 +748,8 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 
 /usr/lib/libIex-3_5.so.34:
 
+/usr/lib/libgraphite2.so.3:
+
 /usr/lib/libblas.so.3:
 
 /usr/lib32/libgfortran.so.5:
@@ -712,8 +757,6 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 /usr/lib/libgfortran.so.5:
 
 /usr/lib/libdbus-1.so.3:
-
-/usr/lib/libgraphite2.so.3:
 
 /usr/lib32/libexpat.so.1:
 
@@ -761,6 +804,44 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 
 /usr/lib/libnettle.so.9:
 
+/usr/lib32/libnghttp3.so.9:
+
+/usr/lib/libnghttp3.so.9:
+
+/usr/lib32/libngtcp2_crypto_ossl.so.0:
+
+/usr/lib/libngtcp2_crypto_ossl.so.0:
+
+/usr/lib32/libngtcp2.so.16:
+
+/usr/lib/libngtcp2.so.16:
+
+/usr/lib32/libnghttp2.so.14:
+
+/usr/lib/libnghttp2.so.14:
+
+/usr/lib32/libssh2.so.1:
+
+/usr/lib/libssh2.so.1:
+
+/usr/lib32/libpsl.so.5:
+
+/usr/lib/libpsl.so.5:
+
+/usr/lib32/libssl.so.4:
+
+/usr/lib/libssl.so.4:
+
+/usr/lib32/libgssapi_krb5.so.2:
+
+/usr/lib/libgssapi_krb5.so.2:
+
+/usr/lib/libmbedcrypto.so.16:
+
+/usr/lib/libcjson.so.1:
+
+/usr/lib/liblz4.so.1:
+
 /usr/lib/libsodium.so.26:
 
 /usr/lib/libpgm-5.3.so.0:
@@ -807,7 +888,7 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 
 /usr/lib/libfribidi.so.0:
 
-/usr/lib/libplacebo.so.360:
+/usr/lib/libplacebo.so.387:
 
 /usr/lib/libvmaf.so.3:
 
@@ -838,6 +919,30 @@ CMakeFiles/kmeans_cuda.dir/kmeans_cuda.cu.o:
 /usr/lib/libbrotlicommon.so.1:
 
 /usr/lib/libopenjph.so.0.33:
+
+/usr/lib32/libkrb5.so.3:
+
+/usr/lib/libkrb5.so.3:
+
+/usr/lib32/libk5crypto.so.3:
+
+/usr/lib/libk5crypto.so.3:
+
+/usr/lib32/libcom_err.so.2:
+
+/usr/lib/libcom_err.so.2:
+
+/usr/lib32/libkrb5support.so.0:
+
+/usr/lib/libkrb5support.so.0:
+
+/usr/lib32/libkeyutils.so.1:
+
+/usr/lib/libkeyutils.so.1:
+
+/usr/lib32/libresolv.so.2:
+
+/usr/lib/libresolv.so.2:
 
 /usr/lib32/libmount.so.1:
 

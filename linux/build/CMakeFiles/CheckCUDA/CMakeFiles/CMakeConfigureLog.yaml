@@ -1,0 +1,1556 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/uname"
+      - "/home/phuc/.local/bin/uname"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/uname"
+      - "/home/phuc/.espressif/eim_gui/uname"
+      - "/home/phuc/.npm-global/bin/uname"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/uname"
+      - "/home/phuc/.cargo/bin/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      The system is: Linux - 7.3.7-1-cachyos - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:39 (_cmake_find_compiler)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_CUDA_COMPILER"
+    description: "CUDA compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/nvcc"
+    candidate_directories:
+      - "/usr/bin/"
+    found: "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/nvcc"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1392 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:99 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Checking whether the CUDA compiler is NVIDIA using "" matched "nvcc: [^
+      ]+ Cuda compiler driver":
+      nvcc: NVIDIA (R) Cuda compiler driver
+      Copyright (c) 2005-2025 NVIDIA Corporation
+      Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+      Cuda compilation tools, release 13.0, V13.0.88
+      Build cuda_13.0.r13.0/compiler.36424714_0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:53 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:163 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCUDACompilerId.cu.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCUDACompilerId.cu.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:53 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:163 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Compiling the CUDA compiler identification source file "CMakeCUDACompilerId.cu" succeeded.
+      Compiler: /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/nvcc 
+      Build flags: 
+      Id flags: --keep;--keep-dir;tmp;-ccbin=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++ -v
+      
+      The output was:
+      0
+      #$ _NVVM_BRANCH_=nvvm
+      #$ _SPACE_= 
+      #$ _CUDART_=cudart
+      #$ _HERE_=/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin
+      #$ _THERE_=/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin
+      #$ _TARGET_SIZE_=
+      #$ _TARGET_DIR_=
+      #$ _TARGET_SIZE_=64
+      #$ TOP=/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..
+      #$ CICC_PATH=/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/../nvvm/bin
+      #$ NVVMIR_LIBRARY_DIR=/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/../nvvm/libdevice
+      #$ LD_LIBRARY_PATH=/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/../lib:
+      #$ PATH=/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/../nvvm/bin:/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin:/home/phuc/.local/share/bc-hpc-tools/bin:/home/phuc/.local/bin:/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3:/home/phuc/.local/bin:/home/phuc/.espressif/eim_gui:/home/phuc/.npm-global/bin:/home/phuc/.nvm/versions/node/v24.15.0/bin:/home/phuc/.local/bin:/home/phuc/.cargo/bin:/home/phuc/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64
+      #$ INCLUDES="-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"  
+      #$ SYSTEM_INCLUDES="-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"  
+      #$ LIBRARIES=  "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"
+      #$ CUDAFE_FLAGS=
+      #$ PTXAS_FLAGS=
+      #$ rm tmp/a_dlink.reg.c
+      #$ "/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"    -D__CUDACC_VER_MAJOR__=13 -D__CUDACC_VER_MINOR__=0 -D__CUDACC_VER_BUILD__=88 -D__CUDA_API_VER_MAJOR__=13 -D__CUDA_API_VER_MINOR__=0 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -D__CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" 
+      #$ cudafe++ --c++17 --static-host-stub --device-hidden-visibility --gnu_version=140400 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/4.5.1/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" 
+      #$ "/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH__=750 -D__CUDA_ARCH_LIST__=750 -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"    -D__CUDACC_VER_MAJOR__=13 -D__CUDACC_VER_MINOR__=0 -D__CUDACC_VER_BUILD__=88 -D__CUDA_API_VER_MAJOR__=13 -D__CUDA_API_VER_MINOR__=0 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -D__CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" 
+      #$ "$CICC_PATH/cicc" --c++17 --static-host-stub --device-hidden-visibility --gnu_version=140400 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/4.5.1/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_75 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"
+      #$ ptxas -arch=sm_75 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_75.cubin" 
+      #$ fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=75,file=tmp/CMakeCUDACompilerId.sm_75.cubin" "--image3=kind=ptx,sm=75,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" 
+      #$ "/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH__=750 -D__CUDA_ARCH_LIST__=750 -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" 
+      #$ nvlink -m64 --arch=sm_75 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_75.cubin" --host-ccbin "/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++"
+      #$ fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=75,file=tmp/a_dlink.sm_75.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" 
+      #$ "/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\""  -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"    -D__CUDACC_VER_MAJOR__=13 -D__CUDACC_VER_MINOR__=0 -D__CUDACC_VER_BUILD__=88 -D__CUDA_API_VER_MAJOR__=13 -D__CUDA_API_VER_MINOR__=0 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -D__CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -m64 "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/crt/link.stub" -o "tmp/a_dlink.o" 
+      #$ "/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" 
+      
+      
+      Compilation of the CUDA compiler identification source "CMakeCUDACompilerId.cu" produced "a.out"
+      
+      The CUDA compiler identification is NVIDIA, found in:
+        /home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/4.5.1/CompilerIdCUDA/a.out
+      The host compiler identification is GNU
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/ar"
+      - "/home/phuc/.local/bin/ar"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/ar"
+      - "/home/phuc/.espressif/eim_gui/ar"
+      - "/home/phuc/.npm-global/bin/ar"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/ar"
+      - "/home/phuc/.cargo/bin/ar"
+      - "/usr/local/bin/ar"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/ranlib"
+      - "/home/phuc/.local/bin/ranlib"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/ranlib"
+      - "/home/phuc/.espressif/eim_gui/ranlib"
+      - "/home/phuc/.npm-global/bin/ranlib"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/ranlib"
+      - "/home/phuc/.cargo/bin/ranlib"
+      - "/usr/local/bin/ranlib"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/strip"
+      - "/home/phuc/.local/bin/strip"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/strip"
+      - "/home/phuc/.espressif/eim_gui/strip"
+      - "/home/phuc/.npm-global/bin/strip"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/strip"
+      - "/home/phuc/.cargo/bin/strip"
+      - "/usr/local/bin/strip"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/ld"
+      - "/home/phuc/.local/bin/ld"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/ld"
+      - "/home/phuc/.espressif/eim_gui/ld"
+      - "/home/phuc/.npm-global/bin/ld"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/ld"
+      - "/home/phuc/.cargo/bin/ld"
+      - "/usr/local/bin/ld"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/nm"
+      - "/home/phuc/.local/bin/nm"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/nm"
+      - "/home/phuc/.espressif/eim_gui/nm"
+      - "/home/phuc/.npm-global/bin/nm"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/nm"
+      - "/home/phuc/.cargo/bin/nm"
+      - "/usr/local/bin/nm"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/objdump"
+      - "/home/phuc/.local/bin/objdump"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/objdump"
+      - "/home/phuc/.espressif/eim_gui/objdump"
+      - "/home/phuc/.npm-global/bin/objdump"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/objdump"
+      - "/home/phuc/.cargo/bin/objdump"
+      - "/usr/local/bin/objdump"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/objcopy"
+      - "/home/phuc/.local/bin/objcopy"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/objcopy"
+      - "/home/phuc/.espressif/eim_gui/objcopy"
+      - "/home/phuc/.npm-global/bin/objcopy"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/objcopy"
+      - "/home/phuc/.cargo/bin/objcopy"
+      - "/usr/local/bin/objcopy"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/readelf"
+      - "/home/phuc/.local/bin/readelf"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/readelf"
+      - "/home/phuc/.espressif/eim_gui/readelf"
+      - "/home/phuc/.npm-global/bin/readelf"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/readelf"
+      - "/home/phuc/.cargo/bin/readelf"
+      - "/usr/local/bin/readelf"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/dlltool"
+      - "/home/phuc/.local/bin/dlltool"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/dlltool"
+      - "/home/phuc/.espressif/eim_gui/dlltool"
+      - "/home/phuc/.npm-global/bin/dlltool"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/dlltool"
+      - "/home/phuc/.cargo/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/bin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/var/lib/flatpak/exports/bin/dlltool"
+      - "/usr/lib/jvm/default/bin/dlltool"
+      - "/usr/bin/site_perl/dlltool"
+      - "/usr/bin/vendor_perl/dlltool"
+      - "/usr/bin/core_perl/dlltool"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/addr2line"
+      - "/home/phuc/.local/bin/addr2line"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/addr2line"
+      - "/home/phuc/.espressif/eim_gui/addr2line"
+      - "/home/phuc/.npm-global/bin/addr2line"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/addr2line"
+      - "/home/phuc/.cargo/bin/addr2line"
+      - "/usr/local/bin/addr2line"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:186 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/"
+      - "/home/phuc/.local/bin/"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/"
+      - "/home/phuc/.espressif/eim_gui/"
+      - "/home/phuc/.npm-global/bin/"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/"
+      - "/home/phuc/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/sbin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/"
+    searched_directories:
+      - "/home/phuc/.local/share/bc-hpc-tools/bin/tapi"
+      - "/home/phuc/.local/bin/tapi"
+      - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3/tapi"
+      - "/home/phuc/.espressif/eim_gui/tapi"
+      - "/home/phuc/.npm-global/bin/tapi"
+      - "/home/phuc/.nvm/versions/node/v24.15.0/bin/tapi"
+      - "/home/phuc/.cargo/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/var/lib/flatpak/exports/bin/tapi"
+      - "/usr/lib/jvm/default/bin/tapi"
+      - "/usr/bin/site_perl/tapi"
+      - "/usr/bin/vendor_perl/tapi"
+      - "/usr/bin/core_perl/tapi"
+      - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/phuc/.local/share/bc-hpc-tools/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.espressif/eim_gui"
+        - "/home/phuc/.npm-global/bin"
+        - "/home/phuc/.nvm/versions/node/v24.15.0/bin"
+        - "/home/phuc/.local/bin"
+        - "/home/phuc/.cargo/bin"
+        - "/home/phuc/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/sbin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeNVCCParseImplicitInfo.cmake:150 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:297 (cmake_nvcc_parse_implicit_info)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed CUDA nvcc implicit link information:
+        found 'PATH=' string: [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/../nvvm/bin:/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin:/home/phuc/.local/share/bc-hpc-tools/bin:/home/phuc/.local/bin:/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3:/home/phuc/.local/bin:/home/phuc/.espressif/eim_gui:/home/phuc/.npm-global/bin:/home/phuc/.nvm/versions/node/v24.15.0/bin:/home/phuc/.local/bin:/home/phuc/.cargo/bin:/home/phuc/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64]
+        found 'LIBRARIES=' string: ["-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"]
+        found 'INCLUDES=' string: ["-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"  ]
+        found 'SYSTEM_INCLUDES=' string: ["-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"  ]
+        considering line: [#$ rm tmp/a_dlink.reg.c]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"    -D__CUDACC_VER_MAJOR__=13 -D__CUDACC_VER_MINOR__=0 -D__CUDACC_VER_BUILD__=88 -D__CUDA_API_VER_MAJOR__=13 -D__CUDA_API_VER_MINOR__=0 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -D__CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [cudafe++ --c++17 --static-host-stub --device-hidden-visibility --gnu_version=140400 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/4.5.1/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH__=750 -D__CUDA_ARCH_LIST__=750 -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"    -D__CUDACC_VER_MAJOR__=13 -D__CUDACC_VER_MINOR__=0 -D__CUDACC_VER_BUILD__=88 -D__CUDA_API_VER_MAJOR__=13 -D__CUDA_API_VER_MINOR__=0 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -D__CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" ]
+        considering line: ["$CICC_PATH/cicc" --c++17 --static-host-stub --device-hidden-visibility --gnu_version=140400 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/4.5.1/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_75 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"]
+        considering line: [ptxas -arch=sm_75 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_75.cubin" ]
+        considering line: [fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=75,file=tmp/CMakeCUDACompilerId.sm_75.cubin" "--image3=kind=ptx,sm=75,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" ]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH__=750 -D__CUDA_ARCH_LIST__=750 -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" ]
+        considering line: [nvlink -m64 --arch=sm_75 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_75.cubin" --host-ccbin "/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++"]
+          ignoring nvlink line
+        considering line: [fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=75,file=tmp/a_dlink.sm_75.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" ]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\""  -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"    -D__CUDACC_VER_MAJOR__=13 -D__CUDACC_VER_MINOR__=0 -D__CUDACC_VER_BUILD__=88 -D__CUDA_API_VER_MAJOR__=13 -D__CUDA_API_VER_MINOR__=0 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -D__CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -m64 "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/crt/link.stub" -o "tmp/a_dlink.o" ]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          extracted link line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+        considering line: []
+        extracted link launcher absolute path: [/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++]
+      
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        link line: [cuda-fake-ld "/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          arg [cuda-fake-ld] ==> ignore
+          arg [/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++] ==> ignore
+          arg [-D__CUDA_ARCH_LIST__=750] ==> ignore
+          arg [-m64] ==> ignore
+          arg [-Wl,--start-group] ==> ignore
+          arg [tmp/a_dlink.o] ==> ignore
+          arg [tmp/CMakeCUDACompilerId.o] ==> ignore
+          arg [-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs] ==> dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs]
+          arg [-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64] ==> dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64]
+          arg [-lcudadevrt] ==> lib [cudadevrt]
+          arg [-lcudart_static] ==> lib [cudart_static]
+          arg [-lrt] ==> lib [rt]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ldl] ==> lib [dl]
+          arg [-Wl,--end-group] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [a.out] ==> skip value of -o
+        collapse library dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs] ==> [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64] ==> [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64]
+        implicit libs: [cudadevrt;cudart_static;rt;pthread;dl]
+        implicit objs: []
+        implicit dirs: [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs;/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeNVCCParseImplicitInfo.cmake:179 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:297 (cmake_nvcc_parse_implicit_info)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed CUDA nvcc include information:
+        found 'PATH=' string: [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/../nvvm/bin:/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin:/home/phuc/.local/share/bc-hpc-tools/bin:/home/phuc/.local/bin:/home/phuc/.codex/tmp/arg0-linux/codex-arg0XSPay3:/home/phuc/.local/bin:/home/phuc/.espressif/eim_gui:/home/phuc/.npm-global/bin:/home/phuc/.nvm/versions/node/v24.15.0/bin:/home/phuc/.local/bin:/home/phuc/.cargo/bin:/home/phuc/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/phuc/.vscode/extensions/openai.chatgpt-26.1123.101703-linux-x64/bin/linux-x86_64]
+        found 'LIBRARIES=' string: ["-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"]
+        found 'INCLUDES=' string: ["-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"  ]
+        found 'SYSTEM_INCLUDES=' string: ["-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"  ]
+        considering line: [#$ rm tmp/a_dlink.reg.c]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"    -D__CUDACC_VER_MAJOR__=13 -D__CUDACC_VER_MINOR__=0 -D__CUDACC_VER_BUILD__=88 -D__CUDA_API_VER_MAJOR__=13 -D__CUDA_API_VER_MINOR__=0 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -D__CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [cudafe++ --c++17 --static-host-stub --device-hidden-visibility --gnu_version=140400 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/4.5.1/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH__=750 -D__CUDA_ARCH_LIST__=750 -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"    -D__CUDACC_VER_MAJOR__=13 -D__CUDACC_VER_MINOR__=0 -D__CUDACC_VER_BUILD__=88 -D__CUDA_API_VER_MAJOR__=13 -D__CUDA_API_VER_MINOR__=0 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -D__CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" ]
+        considering line: ["$CICC_PATH/cicc" --c++17 --static-host-stub --device-hidden-visibility --gnu_version=140400 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/4.5.1/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_75 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"]
+        considering line: [ptxas -arch=sm_75 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_75.cubin" ]
+        considering line: [fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=75,file=tmp/CMakeCUDACompilerId.sm_75.cubin" "--image3=kind=ptx,sm=75,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" ]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH__=750 -D__CUDA_ARCH_LIST__=750 -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" ]
+        considering line: [nvlink -m64 --arch=sm_75 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_75.cubin" --host-ccbin "/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++"]
+          ignoring nvlink line
+        considering line: [fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=75,file=tmp/a_dlink.sm_75.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" ]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\""  -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include"   "-isystem" "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"    -D__CUDACC_VER_MAJOR__=13 -D__CUDACC_VER_MINOR__=0 -D__CUDACC_VER_BUILD__=88 -D__CUDA_API_VER_MAJOR__=13 -D__CUDA_API_VER_MINOR__=0 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -D__CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -m64 "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/crt/link.stub" -o "tmp/a_dlink.o" ]
+        considering line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          extracted link line: ["/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+        considering line: []
+        extracted link launcher absolute path: [/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++]
+      
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        link line: [cuda-fake-ld "/home/phuc/.local/share/bc-hpc-compiler/bin"/x86_64-conda-linux-gnu-g++ -D__CUDA_ARCH_LIST__=750 -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs" "-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          arg [cuda-fake-ld] ==> ignore
+          arg [/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++] ==> ignore
+          arg [-D__CUDA_ARCH_LIST__=750] ==> ignore
+          arg [-m64] ==> ignore
+          arg [-Wl,--start-group] ==> ignore
+          arg [tmp/a_dlink.o] ==> ignore
+          arg [tmp/CMakeCUDACompilerId.o] ==> ignore
+          arg [-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs] ==> dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs]
+          arg [-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64] ==> dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64]
+          arg [-lcudadevrt] ==> lib [cudadevrt]
+          arg [-lcudart_static] ==> lib [cudart_static]
+          arg [-lrt] ==> lib [rt]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ldl] ==> lib [dl]
+          arg [-Wl,--end-group] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [a.out] ==> skip value of -o
+        collapse library dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64/stubs] ==> [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//lib64] ==> [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64]
+        implicit libs: [cudadevrt;cudart_static;rt;pthread;dl]
+        implicit objs: []
+        implicit dirs: [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs;/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCUDACompiler.cmake:38 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    checks:
+      - "Detecting CUDA compiler ABI info"
+    directories:
+      source: "/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-AQquhv"
+      binary: "/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-AQquhv"
+    cmakeVariables:
+      CMAKE_CUDA_ARCHITECTURES: "75"
+      CMAKE_CUDA_FLAGS: ""
+      CMAKE_CUDA_FLAGS_DEBUG: "-g"
+      CMAKE_CUDA_RUNTIME_LIBRARY: "Static"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: ""
+    buildResult:
+      variable: "CMAKE_CUDA_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-AQquhv'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8cf03/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_8cf03.dir/build.make CMakeFiles/cmTC_8cf03.dir/build
+        make[1]: Entering directory '/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-AQquhv'
+        Building CUDA object CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o
+        /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/nvcc -forward-unknown-to-host-compiler -ccbin=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++   "--generate-code=arch=compute_75,code=[compute_75,sm_75]"   -Xcompiler=-v -MD -MT CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o -MF CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o.d -x cu -c /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o
+        Reading specs from /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/specs
+        could not find specs file conda.specs
+        COLLECT_GCC=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++
+        Target: x86_64-conda-linux-gnu
+        Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c,c++,fortran,objc,obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 14.4.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 14.4.0 (conda-forge gcc 14.4.0-7) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-D' '__CUDACC_VER_MAJOR__=13' '-D' '__CUDACC_VER_MINOR__=0' '-D' '__CUDACC_VER_BUILD__=88' '-D' '__CUDA_API_VER_MAJOR__=13' '-D' '__CUDA_API_VER_MINOR__=0' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-D' '__CUDACC_DEVICE_ATOMIC_BUILTINS__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.ii' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/'
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/cc1plus -E -quiet -v -I /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include -imultiarch x86_64-linux-gnu -iprefix /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/ -isysroot /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot -D_GNU_SOURCE -D __CUDA_ARCH__=750 -D __CUDA_ARCH_LIST__=750 -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=13 -D __CUDACC_VER_MINOR__=0 -D __CUDACC_VER_BUILD__=88 -D __CUDA_API_VER_MAJOR__=13 -D __CUDA_API_VER_MINOR__=0 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -D __CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -isystem /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/ -dumpbase tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.cu -dumpbase-ext .cu
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include/x86_64-linux-gnu"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include
+        End of search list.
+        COMPILER_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/
+        LIBRARY_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-D' '__CUDACC_VER_MAJOR__=13' '-D' '__CUDACC_VER_MINOR__=0' '-D' '__CUDACC_VER_BUILD__=88' '-D' '__CUDA_API_VER_MAJOR__=13' '-D' '__CUDA_API_VER_MINOR__=0' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-D' '__CUDACC_DEVICE_ATOMIC_BUILTINS__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.ii' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.'
+        Reading specs from /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/specs
+        could not find specs file conda.specs
+        COLLECT_GCC=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++
+        Target: x86_64-conda-linux-gnu
+        Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c,c++,fortran,objc,obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 14.4.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 14.4.0 (conda-forge gcc 14.4.0-7) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=750' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-D' '__CUDACC_VER_MAJOR__=13' '-D' '__CUDACC_VER_MINOR__=0' '-D' '__CUDACC_VER_BUILD__=88' '-D' '__CUDA_API_VER_MAJOR__=13' '-D' '__CUDA_API_VER_MINOR__=0' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-D' '__CUDACC_DEVICE_ATOMIC_BUILTINS__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/'
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/cc1plus -E -quiet -v -I /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include -imultiarch x86_64-linux-gnu -iprefix /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/ -isysroot /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot -D_GNU_SOURCE -D __CUDA_ARCH_LIST__=750 -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=13 -D __CUDACC_VER_MINOR__=0 -D __CUDACC_VER_BUILD__=88 -D __CUDA_API_VER_MAJOR__=13 -D __CUDA_API_VER_MINOR__=0 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -D __CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -isystem /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/ -dumpbase tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.cu -dumpbase-ext .cu
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include/x86_64-linux-gnu"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include
+        End of search list.
+        COMPILER_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/
+        LIBRARY_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=750' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-D' '__CUDACC_VER_MAJOR__=13' '-D' '__CUDACC_VER_MINOR__=0' '-D' '__CUDACC_VER_BUILD__=88' '-D' '__CUDA_API_VER_MAJOR__=13' '-D' '__CUDA_API_VER_MINOR__=0' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-D' '__CUDACC_DEVICE_ATOMIC_BUILTINS__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.'
+        Reading specs from /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/specs
+        could not find specs file conda.specs
+        COLLECT_GCC=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++
+        Target: x86_64-conda-linux-gnu
+        Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c,c++,fortran,objc,obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 14.4.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 14.4.0 (conda-forge gcc 14.4.0-7) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-m64' '-o' 'CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8cf03.dir/'
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/cc1plus -quiet -v -I /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include -imultiarch x86_64-linux-gnu -iprefix /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/ -isysroot /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot -D_GNU_SOURCE -D __CUDA_ARCH__=750 -D __CUDA_ARCH_LIST__=750 -D CUDA_DOUBLE_MATH_FUNCTIONS -isystem /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl /tmp/tmpxft_0000fae0_00000000-6_CMakeCUDACompilerABI.cudafe1.cpp -quiet -dumpdir CMakeFiles/cmTC_8cf03.dir/ -dumpbase CMakeCUDACompilerABI.cu.cpp -dumpbase-ext .cpp -m64 -mtune=generic -march=x86-64 -Wno-psabi -version -o /tmp/ccANqBIF.s
+        GNU C++17 (conda-forge gcc 14.4.0-7) version 14.4.0 (x86_64-conda-linux-gnu)
+        	compiled by GNU C version 16.2.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"
+        ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"
+        ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include/x86_64-linux-gnu"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include
+        End of search list.
+        Compiler executable checksum: ab17971d3b78a69847f737409ed20a95
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-m64' '-o' 'CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8cf03.dir/'
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/as -v -I /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include --64 -o CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o /tmp/ccANqBIF.s
+        GNU assembler version 2.46.1 (x86_64-conda-linux-gnu) using BFD version (GNU Binutils) 2.46.1
+        COMPILER_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/
+        LIBRARY_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-m64' '-o' 'CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.'
+        Linking CUDA executable cmTC_8cf03
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8cf03.dir/link.txt --verbose=1
+        Reading specs from /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/specs
+        could not find specs file conda.specs
+        COLLECT_GCC=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++
+        COLLECT_LTO_WRAPPER=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/lto-wrapper
+        Target: x86_64-conda-linux-gnu
+        Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c,c++,fortran,objc,obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 14.4.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 14.4.0 (conda-forge gcc 14.4.0-7) 
+        COMPILER_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/
+        LIBRARY_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8cf03' '-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs' '-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8cf03.'
+         /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/collect2 -plugin /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/liblto_plugin.so -plugin-opt=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJNX08J.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8cf03 /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../.. -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib -v CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/phuc/.local/share/bc-hpc-compiler/lib
+        collect2 version 14.4.0
+        /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/ld -plugin /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/liblto_plugin.so -plugin-opt=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJNX08J.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8cf03 /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../.. -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib -v CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/phuc/.local/share/bc-hpc-compiler/lib
+        GNU ld (GNU Binutils) 2.46.1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8cf03' '-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs' '-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8cf03.'
+        /home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++ -v -Wl,-v CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o -o cmTC_8cf03  -lcudadevrt -lcudart_static -lrt -lpthread -ldl  -L"/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs" -L"/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64"
+        make[1]: Leaving directory '/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-AQquhv'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCUDACompiler.cmake:38 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed CUDA implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include]
+          add: [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++]
+          add: [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu]
+          add: [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward]
+          add: [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include]
+          add: [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed]
+          add: [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include]
+        end of search list found
+        collapse include dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include] ==> [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/include]
+        collapse include dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++]
+        collapse include dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu]
+        collapse include dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward]
+        collapse include dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include]
+        collapse include dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed]
+        collapse include dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include] ==> [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/usr/include]
+        implicit include dirs: [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/include;/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++;/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu;/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward;/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include;/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed;/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCUDACompiler.cmake:38 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed CUDA implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-AQquhv']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8cf03/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_8cf03.dir/build.make CMakeFiles/cmTC_8cf03.dir/build]
+        ignore line: [make[1]: Entering directory '/home/phuc/BC_HPC/linux/build/CMakeFiles/CheckCUDA/CMakeFiles/CMakeScratch/TryCompile-AQquhv']
+        ignore line: [Building CUDA object CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o]
+        ignore line: [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/nvcc -forward-unknown-to-host-compiler -ccbin=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++   "--generate-code=arch=compute_75 code=[compute_75 sm_75]"   -Xcompiler=-v -MD -MT CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o -MF CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o.d -x cu -c /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o]
+        ignore line: [Reading specs from /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/specs]
+        ignore line: [could not find specs file conda.specs]
+        ignore line: [COLLECT_GCC=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++]
+        ignore line: [Target: x86_64-conda-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c c++ fortran objc obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 14.4.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 14.4.0 (conda-forge gcc 14.4.0-7) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-D' '__CUDACC_VER_MAJOR__=13' '-D' '__CUDACC_VER_MINOR__=0' '-D' '__CUDACC_VER_BUILD__=88' '-D' '__CUDA_API_VER_MAJOR__=13' '-D' '__CUDA_API_VER_MINOR__=0' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-D' '__CUDACC_DEVICE_ATOMIC_BUILTINS__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.ii' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/']
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/cc1plus -E -quiet -v -I /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include -imultiarch x86_64-linux-gnu -iprefix /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/ -isysroot /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot -D_GNU_SOURCE -D __CUDA_ARCH__=750 -D __CUDA_ARCH_LIST__=750 -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=13 -D __CUDACC_VER_MINOR__=0 -D __CUDACC_VER_BUILD__=88 -D __CUDA_API_VER_MAJOR__=13 -D __CUDA_API_VER_MINOR__=0 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -D __CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -isystem /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/ -dumpbase tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.cu -dumpbase-ext .cu]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include/x86_64-linux-gnu"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-D' '__CUDACC_VER_MAJOR__=13' '-D' '__CUDACC_VER_MINOR__=0' '-D' '__CUDACC_VER_BUILD__=88' '-D' '__CUDA_API_VER_MAJOR__=13' '-D' '__CUDA_API_VER_MINOR__=0' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-D' '__CUDACC_DEVICE_ATOMIC_BUILTINS__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.ii' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/tmpxft_0000fae0_00000000-7_CMakeCUDACompilerABI.cpp1.']
+        ignore line: [Reading specs from /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/specs]
+        ignore line: [could not find specs file conda.specs]
+        ignore line: [COLLECT_GCC=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++]
+        ignore line: [Target: x86_64-conda-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c c++ fortran objc obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 14.4.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 14.4.0 (conda-forge gcc 14.4.0-7) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=750' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-D' '__CUDACC_VER_MAJOR__=13' '-D' '__CUDACC_VER_MINOR__=0' '-D' '__CUDACC_VER_BUILD__=88' '-D' '__CUDA_API_VER_MAJOR__=13' '-D' '__CUDA_API_VER_MINOR__=0' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-D' '__CUDACC_DEVICE_ATOMIC_BUILTINS__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/']
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/cc1plus -E -quiet -v -I /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include -imultiarch x86_64-linux-gnu -iprefix /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/ -isysroot /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot -D_GNU_SOURCE -D __CUDA_ARCH_LIST__=750 -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=13 -D __CUDACC_VER_MINOR__=0 -D __CUDACC_VER_BUILD__=88 -D __CUDA_API_VER_MAJOR__=13 -D __CUDA_API_VER_MINOR__=0 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -D __CUDACC_DEVICE_ATOMIC_BUILTINS__=1 -isystem /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/ -dumpbase tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.cu -dumpbase-ext .cu]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include/x86_64-linux-gnu"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=750' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-D' '__CUDACC_VER_MAJOR__=13' '-D' '__CUDACC_VER_MINOR__=0' '-D' '__CUDACC_VER_BUILD__=88' '-D' '__CUDA_API_VER_MAJOR__=13' '-D' '__CUDA_API_VER_MINOR__=0' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-D' '__CUDACC_DEVICE_ATOMIC_BUILTINS__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/tmpxft_0000fae0_00000000-5_CMakeCUDACompilerABI.cpp4.']
+        ignore line: [Reading specs from /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/specs]
+        ignore line: [could not find specs file conda.specs]
+        ignore line: [COLLECT_GCC=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++]
+        ignore line: [Target: x86_64-conda-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c c++ fortran objc obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 14.4.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 14.4.0 (conda-forge gcc 14.4.0-7) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-m64' '-o' 'CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8cf03.dir/']
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/cc1plus -quiet -v -I /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include -imultiarch x86_64-linux-gnu -iprefix /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/ -isysroot /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot -D_GNU_SOURCE -D __CUDA_ARCH__=750 -D __CUDA_ARCH_LIST__=750 -D CUDA_DOUBLE_MATH_FUNCTIONS -isystem /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl /tmp/tmpxft_0000fae0_00000000-6_CMakeCUDACompilerABI.cudafe1.cpp -quiet -dumpdir CMakeFiles/cmTC_8cf03.dir/ -dumpbase CMakeCUDACompilerABI.cu.cpp -dumpbase-ext .cpp -m64 -mtune=generic -march=x86-64 -Wno-psabi -version -o /tmp/ccANqBIF.s]
+        ignore line: [GNU C++17 (conda-forge gcc 14.4.0-7) version 14.4.0 (x86_64-conda-linux-gnu)]
+        ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/include"]
+        ignore line: [ignoring nonexistent directory "/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include/x86_64-linux-gnu"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/x86_64-conda-linux-gnu]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++/backward]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/include-fixed]
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: ab17971d3b78a69847f737409ed20a95]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-m64' '-o' 'CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8cf03.dir/']
+        ignore line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/as -v -I /home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include --64 -o CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o /tmp/ccANqBIF.s]
+        ignore line: [GNU assembler version 2.46.1 (x86_64-conda-linux-gnu) using BFD version (GNU Binutils) 2.46.1]
+        ignore line: [COMPILER_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=750' '-D' '__CUDA_ARCH_LIST__=750' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include' '-isystem' '/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/bin/..//include/cccl' '-m64' '-o' 'CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.']
+        ignore line: [Linking CUDA executable cmTC_8cf03]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8cf03.dir/link.txt --verbose=1]
+        ignore line: [Reading specs from /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/specs]
+        ignore line: [could not find specs file conda.specs]
+        ignore line: [COLLECT_GCC=/home/phuc/.local/share/bc-hpc-compiler/bin/x86_64-conda-linux-gnu-g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/lto-wrapper]
+        ignore line: [Target: x86_64-conda-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c c++ fortran objc obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 14.4.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300775230/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 14.4.0 (conda-forge gcc 14.4.0-7) ]
+        ignore line: [COMPILER_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8cf03' '-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs' '-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8cf03.']
+        link line: [ /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/collect2 -plugin /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/liblto_plugin.so -plugin-opt=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJNX08J.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8cf03 /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../.. -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib -v CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/phuc/.local/share/bc-hpc-compiler/lib]
+          arg [/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/liblto_plugin.so] ==> skip value of -plugin
+          arg [-plugin-opt=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccJNX08J.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--sysroot=/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore, skip following value
+          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
+          arg [-pie] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_8cf03] ==> skip value of -o
+          arg [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o] ==> obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o]
+          arg [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o] ==> obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o]
+          arg [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o] ==> obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o]
+          arg [-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs] ==> dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs]
+          arg [-L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64] ==> dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64]
+          arg [-L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0] ==> dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0]
+          arg [-L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc] ==> dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc]
+          arg [-L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64] ==> dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64]
+          arg [-L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64] ==> dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64]
+          arg [-L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib] ==> dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib]
+          arg [-L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../..] ==> dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../..]
+          arg [-L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib] ==> dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib]
+          arg [-L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib] ==> dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o] ==> ignore
+          arg [-lcudadevrt] ==> lib [cudadevrt]
+          arg [-lcudart_static] ==> lib [cudart_static]
+          arg [-lrt] ==> lib [rt]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ldl] ==> lib [dl]
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o] ==> obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o]
+          arg [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o] ==> obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o]
+          arg [-rpath] ==> ignore
+          arg [/home/phuc/.local/share/bc-hpc-compiler/lib] ==> ignore
+        ignore line: [collect2 version 14.4.0]
+        link line: [/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/ld -plugin /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/liblto_plugin.so -plugin-opt=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJNX08J.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8cf03 /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../.. -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib -v CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/phuc/.local/share/bc-hpc-compiler/lib] ==> linker [/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/ld]
+        link line: [/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/ld -plugin /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/liblto_plugin.so -plugin-opt=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJNX08J.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8cf03 /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../.. -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib -v CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/phuc/.local/share/bc-hpc-compiler/lib] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/ld -plugin /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/liblto_plugin.so -plugin-opt=/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJNX08J.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8cf03 /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs -L/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../.. -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib -v CMakeFiles/cmTC_8cf03.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o /home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/phuc/.local/share/bc-hpc-compiler/lib]
+        linker tool for 'CUDA': /home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/ld -m;elf_x86_64
+        collapse obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o] ==> [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib64/Scrt1.o]
+        collapse obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o] ==> [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib64/crti.o]
+        collapse obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o]
+        collapse obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o]
+        collapse obj [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o] ==> [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib64/crtn.o]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs] ==> [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64] ==> [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib/gcc]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64] ==> [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib64]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64] ==> [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/usr/lib64]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../../../x86_64-conda-linux-gnu/lib] ==> [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/lib]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../lib/gcc/x86_64-conda-linux-gnu/14.4.0/../../..] ==> [/home/phuc/.local/share/bc-hpc-compiler/lib]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/lib] ==> [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib]
+        collapse library dir [/home/phuc/.local/share/bc-hpc-compiler/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib] ==> [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/usr/lib]
+        implicit libs: [cudadevrt;cudart_static;rt;pthread;dl;stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib64/Scrt1.o;/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib64/crti.o;/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtbeginS.o;/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0/crtendS.o;/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib64/crtn.o]
+        implicit dirs: [/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64/stubs;/home/phuc/.local/share/bc-hpc-tools/nvidia/cu13/lib64;/home/phuc/.local/share/bc-hpc-compiler/lib/gcc/x86_64-conda-linux-gnu/14.4.0;/home/phuc/.local/share/bc-hpc-compiler/lib/gcc;/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib64;/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/usr/lib64;/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/lib;/home/phuc/.local/share/bc-hpc-compiler/lib;/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/lib;/home/phuc/.local/share/bc-hpc-compiler/x86_64-conda-linux-gnu/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCUDACompiler.cmake:38 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Running the CUDA compiler's linker: "/home/phuc/.local/share/bc-hpc-compiler/bin/../libexec/gcc/x86_64-conda-linux-gnu/14.4.0/ld" "-v"
+      GNU ld (GNU Binutils) 2.46.1
+...

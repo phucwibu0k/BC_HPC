@@ -1,0 +1,26 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 180
+start
+:Đọc ảnh RGB và khởi tạo K tâm;
+repeat
+  :Xóa bộ tổng riêng của các luồng;
+  :Chia vòng lặp theo schedule(static);
+  fork
+    :Luồng 0\nGán cụm đoạn 0;
+    :Cộng tổng riêng 0;
+  fork again
+    :Luồng 1\nGán cụm đoạn 1;
+    :Cộng tổng riêng 1;
+  fork again
+    :Các luồng còn lại\nGán cụm đoạn được giao;
+    :Cộng vào tổng riêng\ncủa từng luồng;
+  end fork
+  :Kết thúc vùng song song\nGộp các tổng riêng;
+  :Cập nhật tâm cụm;
+repeat while (Còn vòng lặp và chưa hội tụ?) is (Có) not (Không)
+:Gán nhãn cuối bằng vòng lặp OpenMP;
+:Dựng ảnh kết quả;
+stop
+@enduml

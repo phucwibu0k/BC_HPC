@@ -36,7 +36,7 @@ def main():
     args = parser.parse_args()
     suffix = ".exe" if os.name == "nt" else ""
     binaries = [args.bin.resolve() / ("kmeans_" + version + suffix)
-                for version in ("sequential", "openmp", "mpi", "cuda")]
+                for version in ("sequential", "openmp", "mpi", "cuda", "cuda_block")]
     available = [b for b in binaries if b.exists()]
     assert binaries[0] in available, "Build the sequential target first"
     print("Testing:", ", ".join(b.name for b in available))
@@ -85,9 +85,9 @@ def main():
                         run([b, source, "--k", k, "--iterations", iterations, "--threads", threads,
                              "--no-gui", "--output", other])
                         assert read_ppm(other) == expected
-                if b.stem == "kmeans_cuda" and name == "iteration-limit":
+                if b.stem in ("kmeans_cuda", "kmeans_cuda_block") and name == "iteration-limit":
                     for block in (32, 128, 1024):
-                        other = root / f"{name}-cuda-{block}.ppm"
+                        other = root / f"{name}-{b.stem}-{block}.ppm"
                         run([b, source, "--k", k, "--iterations", iterations, "--block-size", block,
                              "--no-gui", "--output", other])
                         assert read_ppm(other) == expected

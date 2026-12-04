@@ -1,0 +1,21 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 180
+participant "CPU (host)" as CPU
+participant "GPU (device)" as GPU
+CPU -> CPU : Đọc ảnh RGB, khởi tạo K tâm
+CPU -> GPU : Cấp phát bộ nhớ, chuyển ảnh và tâm
+loop Đến khi hội tụ hoặc đủ số vòng
+  CPU -> GPU : Xóa bộ tổng và cờ dịch chuyển
+  CPU -> GPU : Gọi assign_and_sum
+  GPU -> GPU : Một luồng xử lý một điểm ảnh hợp lệ\nTìm tâm gần nhất, atomicAdd vào tổng toàn cục
+  CPU -> GPU : Gọi update_centers
+  GPU -> GPU : Cập nhật tâm, bật cờ nếu dịch chuyển > 0,1
+  GPU --> CPU : Trả cờ sau khi hai kernel hoàn tất
+end
+CPU -> GPU : Gọi final_labels
+GPU -> GPU : Gán nhãn theo các tâm cuối
+GPU --> CPU : Trả nhãn và tâm cuối
+CPU -> CPU : Dựng ảnh kết quả
+@enduml
